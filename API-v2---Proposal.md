@@ -14,5 +14,6 @@ All timestamps are relative to current `uptime` of the system.
             ...
         ],
         "uptime": (int) 4652789,
+        "uptime-overlaps": (int) 0,
         "last-updated": (int) 4652135
     }
